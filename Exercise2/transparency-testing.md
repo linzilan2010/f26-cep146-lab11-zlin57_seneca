@@ -151,3 +151,67 @@ possible errors.
 - Users can identify and question possible errors.
 - Transparency does not automatically guarantee fairness.
 
+## Round 3: Medical AI Diagnosis Assistant
+
+### Scenario: Medical AI System
+
+**User:** Patient
+
+**AI Decision:** The patient shows a 78% probability
+of having Type 2 Diabetes.
+
+### Decision Factors
+
+| Factor | Patient Information | Assessment |
+|--------|---------------------|------------|
+| Blood Glucose | 185 mg/dL | Elevated |
+| BMI | 32.5 | Increased risk |
+| Age | 45 | Moderate risk |
+| Family History | Both parents have diabetes | High risk |
+| Physical Activity | Sedentary | Risk factor |
+| Symptoms | Excessive thirst and frequent urination | Possible signs of diabetes |
+
+### Questions and Responses
+
+| User Question | AI Response |
+|---------------|-------------|
+| How certain is this diagnosis? | The AI estimates a 78% probability of Type 2 Diabetes, but this is not a confirmed diagnosis. |
+| What specific factors led to this conclusion? | Elevated blood glucose, BMI, age, family history, physical activity, and reported symptoms. |
+| What should I do next? | Consult a doctor for confirmatory tests and treatment options. |
+| Could this be wrong? | Yes. AI predictions may be incorrect because of incomplete information or limitations in the AI model. |
+| What would happen if I change my lifestyle? | Regular physical activity and healthier eating may help reduce health risks. A doctor can provide appropriate medical advice. |
+
+### Reflection
+
+From the user's perspective, I found the medical AI
+helpful because it explained the factors behind its
+prediction and provided clear next steps.
+
+Compared with the black box scholarship AI, the
+medical AI provided more useful information and
+helped me understand the situation better.
+
+From the AI system's perspective, it is important
+to explain the prediction and communicate its
+limitations.
+
+A 78% probability does not mean that the patient
+definitely has diabetes. The AI should support
+medical professionals rather than replace them.
+
+### Comparison with the Scholarship Experience
+
+| Feature | Black Box Scholarship AI | Transparent Scholarship AI | Medical AI |
+|---------|--------------------------|----------------------------|------------|
+| Explanation | None | Weighted scoring criteria | Medical risk factors |
+| Actionable Advice | None | Improve application | Consult a doctor |
+| User Understanding | Low | Higher | Higher |
+| Limitations | Not explained | Scoring inconsistency identified | Not a final diagnosis |
+
+### Key Findings
+
+- Medical AI should explain its predictions.
+- AI predictions are not always correct.
+- Users should understand the limitations of AI.
+- Important medical decisions require professional review.
+- Transparency helps users make informed decisions.
