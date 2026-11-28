@@ -378,3 +378,36 @@ errors, and request human review when necessary.
 
 The explanation should also use clear language that
 users can easily understand.
+
+
+## Conclusion
+
+This exercise demonstrates the importance of transparency
+and explainability in AI decision-making systems.
+
+The black box AI showed how a lack of explanation can
+reduce user trust and make decisions difficult to understand.
+
+The transparent scholarship AI demonstrated how clear
+explanations can help users identify areas for improvement
+and discover possible errors.
+
+The medical AI demonstrated the importance of explaining
+predictions, communicating limitations, and including
+professional human oversight.
+
+As a future programmer, I learned that AI systems should
+not only focus on accuracy and efficiency but also on
+fairness, transparency, privacy, and accountability.
+
+Developers have an ethical responsibility to build AI
+systems that users can understand, question, and trust.
+
+## Key Takeaways
+
+- AI transparency improves user understanding.
+- Explainable AI helps identify errors and potential bias.
+- Transparency does not guarantee accuracy or fairness.
+- High-risk AI decisions require human oversight.
+- Programmers must balance transparency, privacy, and security.
+- Responsible AI development requires ethical decision-making.
