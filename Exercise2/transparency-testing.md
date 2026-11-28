@@ -326,3 +326,55 @@ chance to question or challenge the decision.
 
 This could lead to discrimination, unfair treatment,
 and a loss of trust in AI systems.
+
+
+
+## Group Discussion Questions
+
+The following questions are answered as individual
+reflections based on the three role-playing scenarios.
+
+### 1. Should all AI systems be required to explain their decisions?
+
+I believe AI systems should explain their decisions,
+especially when those decisions have a significant
+impact on people's lives.
+
+For example, AI systems used in hiring, education,
+and healthcare should provide clear explanations
+because incorrect decisions could have serious
+consequences.
+
+However, simple AI systems, such as movie or music
+recommendations, may not require detailed explanations.
+
+### 2. Are there situations where transparency might be harmful?
+
+Yes. Providing too much information about an AI
+system could create privacy and security risks.
+
+For example, revealing personal training data could
+violate user privacy. Explaining every detail of a
+fraud detection system could allow people to manipulate
+or bypass the system.
+
+Programmers should balance transparency with privacy
+and security while still providing useful explanations.
+
+### 3. How detailed should explanations be for different types of decisions?
+
+The level of detail should depend on the importance
+and potential consequences of the decision.
+
+| Decision Type | Level of Explanation | Example |
+|---------------|----------------------|---------|
+| Low-risk | Simple explanation | Movie recommendations |
+| Medium-risk | Relevant factors and reasons | Product recommendations |
+| High-risk | Detailed reasoning, limitations, and next steps | Hiring, scholarships, and medical predictions |
+
+High-risk AI systems should provide enough information
+for users to understand the decision, identify possible
+errors, and request human review when necessary.
+
+The explanation should also use clear language that
+users can easily understand.
