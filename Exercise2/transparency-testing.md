@@ -215,3 +215,114 @@ medical professionals rather than replace them.
 - Users should understand the limitations of AI.
 - Important medical decisions require professional review.
 - Transparency helps users make informed decisions.
+
+
+## Reflection Worksheet
+
+### 1. Emotional Impact
+
+**How did you feel in Round 1 vs Round 2?**
+
+In Round 1, I felt confused and frustrated because
+the AI did not explain why the application was denied.
+
+In Round 2, I felt more comfortable because I could
+understand the reasons behind the decision and
+identify areas for improvement.
+
+**Which interaction felt more fair? Why?**
+
+Round 2 felt more fair because the AI explained its
+selection criteria and scoring process. However,
+transparency does not automatically guarantee that
+the decision is fair or unbiased.
+
+### 2. Understanding
+
+**In which scenario did you better understand the decision?**
+
+I understood the decision better in Round 2 because
+the AI explained how different factors affected
+the final score.
+
+**What specific information was most helpful?**
+
+The individual scores, factor weights, and scholarship
+threshold were the most helpful information.
+
+They also allowed me to identify the difference
+between the reported score and the calculated score.
+
+### 3. Trust
+
+**Which AI system would you trust more? Why?**
+
+I would trust the transparent AI more because it
+provides reasons for its decisions instead of simply
+giving a final result.
+
+Users can review the reasoning and question possible
+errors.
+
+**How did transparency affect your confidence in the system?**
+
+Transparency increased my confidence because I could
+understand how the decision was made.
+
+However, I would still verify important information
+because transparent AI can also make mistakes.
+
+### 4. Actionability
+
+**In which scenario could you take specific action to improve your situation?**
+
+In Round 2, Sarah could submit her SAT scores and
+gain leadership experience to improve her application.
+
+In Round 3, the patient could consult a doctor for
+confirmatory tests and discuss lifestyle changes.
+
+**Why is this important for AI systems?**
+
+AI systems should help users make informed decisions.
+
+Providing clear explanations and practical suggestions
+allows users to understand their situation and take
+appropriate action instead of feeling helpless.
+
+### 5. Programming Implications
+
+**As a future professional, why should programmers build explainable AI?**
+
+As a future programmer, I believe explainable AI
+is important because AI decisions can affect
+people's education, employment, and health.
+
+Explainable AI helps users understand decisions
+and helps programmers identify errors, reduce bias,
+and improve accountability.
+
+**What challenges might programmers face in making AI transparent?**
+
+Some AI models are complex and difficult to explain.
+
+Programmers must also protect personal information,
+maintain system security, and explain technical
+information in simple language.
+
+Finding a balance between transparency, privacy,
+and system performance can be challenging.
+
+**How could lack of transparency become an ethical problem?**
+
+A lack of transparency could hide biased or
+incorrect decisions.
+
+For example, qualified candidates might be rejected
+by a hiring AI without understanding why.
+
+Users may lose opportunities without having a
+chance to question or challenge the decision.
+
+This could lead to discrimination, unfair treatment,
+and a loss of trust in AI systems.
