@@ -75,3 +75,79 @@ the final decision without explaining the reasoning.
 - The user cannot identify areas for improvement.
 - The user cannot determine whether the decision is fair.
 - Lack of transparency reduces user trust.
+
+
+## Round 2: Transparent AI System
+
+### Scenario: College Scholarship AI System
+
+**User:** Sarah Miller
+
+**AI Decision:** Scholarship Denied
+
+### Decision Factors
+
+| Factor | Weight | Score | Reason |
+|--------|--------|-------|--------|
+| GPA | 40% | 76/100 | 3.8/4.0 GPA |
+| Standardized Test Scores | 30% | 45/100 | Missing SAT scores |
+| Volunteer Work | 20% | 85/100 | 2 years of volunteering |
+| Leadership Experience | 10% | 20/100 | No leadership roles listed |
+
+- **Reported Overall Score:** 61/100
+- **Scholarship Threshold:** 75/100
+- **Final Decision:** Denied
+
+### Calculation
+
+Overall Score = (76 × 0.40) + (45 × 0.30) + (85 × 0.20) + (20 × 0.10)
+
+= 30.4 + 13.5 + 17 + 2
+
+= 62.9/100
+
+**Note:** The calculated score is 62.9, while the
+provided scenario reports 61. Both scores are below
+the required threshold of 75, so the final decision
+remains unchanged.
+
+### Questions and Responses
+
+| User Question | AI Response |
+|---------------|-------------|
+| Why was I denied? | Your overall score was below 75. Missing SAT scores and limited leadership experience reduced your score. |
+| What can I do to improve my chances? | Submit your SAT scores, maintain a strong GPA, and gain leadership experience. |
+| Was my application reviewed fairly? | The system uses weighted criteria, but further review is needed to determine whether those criteria are fair. |
+| Can I appeal this decision? | The appeal policy is not provided. You can contact the scholarship office to request a review. |
+| What criteria are used for selection? | GPA (40%), standardized test scores (30%), volunteer work (20%), and leadership experience (10%). |
+
+### Reflection
+
+From the user's perspective, I felt more comfortable
+because the AI explained why the application was denied.
+
+Unlike Round 1, I understood which factors affected
+the decision and what I could do to improve my chances.
+
+From the AI system's perspective, providing explanations
+helped the user understand the decision and identify
+possible errors.
+
+### Comparison with Round 1
+
+| Feature | Black Box AI | Transparent AI |
+|---------|--------------|----------------|
+| Decision Explanation | Not provided | Detailed explanation |
+| Selection Criteria | Hidden | Clearly explained |
+| Improvement Suggestions | None | Specific suggestions |
+| User Trust | Lower | Higher |
+| Ability to Identify Errors | Limited | Improved |
+
+### Key Findings
+
+- Transparent AI explains the reasons behind its decisions.
+- Users can identify specific areas for improvement.
+- Transparency can increase user trust and confidence.
+- Users can identify and question possible errors.
+- Transparency does not automatically guarantee fairness.
+
